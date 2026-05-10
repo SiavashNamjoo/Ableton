@@ -138,23 +138,34 @@ p {
   padding-left: 30px;
 }
 
-.photo_gallery {
-  position: relative;
-  display: flex;
+.photo_gallery{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 58vw;
+  align-items: center;
 }
 
-.green_box {
+.green_box{
   background-color: #b6ffc0;
-  max-width: 100%;
+  grid-column: 1 / 4;
+  grid-row: 1;
+  width: 50vw;
+  height: 100%;
   display: flex;
   flex-direction: column;
-  gap: 150px;
-  padding: 150px 100px;
+  justify-content: space-between;
+  padding: 30px;
 }
-.green_box img {
-  width: 28rem;
+.green_box img{
+  width: 33vw;
+  height: 25vw;
+  object-fit: contain;
 }
-.float_image {
-  position: absolute;
-  width: 28rem;
+.float_image{
+  width: 41vw;
+  height: 41vw;
+  grid-column: 3/ 5;
+  grid-row: 1;
+  z-index: 2;
+  object-fit: cover;
 }
